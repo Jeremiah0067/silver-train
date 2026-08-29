@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speech Pipeline Test</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Speech Pipeline Test</h1>
+    <p class="subtitle">Record your voice. It gets transcribed, then re-spoken in a clear voice. See how long each step takes.</p>
+
+    <button id="recordBtn">Start Recording</button>
+    <div id="recordStatus" class="status"></div>
+
+    <div id="results" class="results hidden">
+      <h2>Transcript</h2>
+      <p id="transcriptText" class="transcript"></p>
+
+      <h2>Converted Speech</h2>
+      <audio id="resultAudio" controls></audio>
+
+      <h2>Timing</h2>
+      <table id="timingTable">
+        <tr><td>Transcription (speech-to-text)</td><td id="sttTime">--</td></tr>
+        <tr><td>Synthesis (text-to-speech)</td><td id="ttsTime">--</td></tr>
+        <tr><td><strong>Total</strong></td><td id="totalTime"><strong>--</strong></td></tr>
+      </table>
+    </div>
+
+    <div id="errorBox" class="error hidden"></div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
